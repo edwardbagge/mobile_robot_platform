@@ -1,6 +1,6 @@
 # Hardware
 
-This folder contains the mechanical design and manufacturing files for the mobile robot platform developed in the thesis *Mobile Robot Platform for Robotics Education*.
+This folder contains the mechanical design and manufacturing files for the mobile robot platform.
 
 The robot combines commercially available components with custom-designed mechanical parts. Its main components include a Raspberry Pi 5, an ESP32 microcontroller, two geared DC motors with encoders, a motor driver, and an RPLIDAR sensor. The custom-designed parts form the chassis and provide mounting and connection points for the components.
 
