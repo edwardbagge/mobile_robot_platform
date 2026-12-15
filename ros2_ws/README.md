@@ -2,7 +2,7 @@
 
 ## Overview
 
-This workspace contains the ROS 2 software used for the mobile robot platform developed in this thesis. It includes the motor control and odometry nodes, LiDAR driver, launch files, and configuration files needed to operate the robot and perform SLAM mapping.
+This workspace contains the ROS 2 software used for the mobile robot platform. It includes the motor control and odometry nodes, LiDAR driver, launch files, and configuration files needed to operate the robot and perform SLAM mapping.
 
 The workspace uses ROS 2 Jazzy on a Raspberry Pi 5 running Ubuntu 24.04. An ESP32 microcontroller handles motor control signals and reads the motor encoders. The Raspberry Pi communicates with the ESP32 through USB.
 
